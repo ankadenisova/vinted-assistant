@@ -1,0 +1,4 @@
+interface:
+  display_name: "Помощник Vinted"
+  short_description: "Фото вещей → объявления на Vinted → торг и этикетки"
+  default_prompt: "Используй $vinted-assistant: подготовь новые вещи для Vinted по последним фотографиям."

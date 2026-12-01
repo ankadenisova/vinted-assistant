@@ -1,0 +1,40 @@
+{
+  "work_dir": "~/vinted",
+  "timezone": "Europe/Lisbon",
+  "owner_language": "ru",
+  "owner_accepts_vinted_risk": false,
+  "vinted": {
+    "site": "https://www.vinted.pt",
+    "listing_language": "pt-PT",
+    "currency": "EUR",
+    "profile_url": "",
+    "promotion": "off"
+  },
+  "photos": {
+    "source": "apple_photos",
+    "initial_window_days": 2,
+    "album": "",
+    "last_scan_at": null
+  },
+  "publishing": {
+    "agent_clicks_upload": false
+  },
+  "negotiation": {
+    "enabled": false,
+    "rule": "accept_at_or_above_approved_price_counter_with_approved_price_below"
+  },
+  "messages": {
+    "auto_reply": false
+  },
+  "monitoring": {
+    "interval_hours": 1,
+    "email_account": "",
+    "automation_id": ""
+  },
+  "printing": {
+    "enabled": false,
+    "printer_queue": "",
+    "paper": "A4",
+    "add_item_note": true
+  }
+}
